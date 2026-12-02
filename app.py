@@ -18,7 +18,7 @@ class AgentLog(db.Model):
     user_prompt = db.Column(db.String(500), nullable=False)
     agent_steps = db.Column(db.String, nullable=False)
     final_response = db.Column(db.Text, nullable=False)
-    created_at = db.Column(db.DateTime, nullable=False, default=datetime.utcnow)
+    # created_at = db.Column(db.DateTime, nullable=False, default=datetime.utcnow)
 
 
 def run_mock_agent(prompt):
